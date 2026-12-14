@@ -1,0 +1,3 @@
+#!/bin/sh -eu
+sed "s|href=\"https://[^\"/]*\"|href=\"https://$(cat CNAME)\"|g" index.html >index.html.tmp
+mv index.html.tmp index.html

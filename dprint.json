@@ -1,0 +1,20 @@
+{
+  "$schema": "https://dprint.dev/schemas/v0.json",
+  "json": {
+    "spaceSurroundingProperties": false
+  },
+  "markup": {
+    "scriptIndent": true,
+    "styleIndent": true
+  },
+  "shuck": {
+    "associations": [
+      "cnamify"
+    ]
+  },
+  "plugins": [
+    "npm:@dprint/json@0.26.0",
+    "npm:dprint-plugin-markup@0.28.0",
+    "npm:@dprint/shuck@0.4.0",
+  ]
+}
